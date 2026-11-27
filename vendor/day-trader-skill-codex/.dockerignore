@@ -1,0 +1,19 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+.git
+.agents
+.codex
+.aws
+.env
+.env.*
+var
+**/__pycache__
+**/*.pyc
+**/*.sqlite*
+**/*.pem
+**/*.key
+.venv
+venv
+trader
+dashboard/node_modules
+dashboard/dist
+dist
